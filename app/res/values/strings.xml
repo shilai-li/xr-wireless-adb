@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">XR Wireless ADB</string>
+    <string name="channel_name">Wireless ADB Guard</string>
+    <string name="channel_desc">Keeps ADB debugging settings active across wake and Wi-Fi reconnects.</string>
+</resources>
